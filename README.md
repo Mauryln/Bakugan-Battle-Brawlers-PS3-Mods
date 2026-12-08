@@ -23,6 +23,32 @@ Turn it off in RecompLauncher's settings, or remove `hd_textures/`.
 The pack is derivative artwork of the game. Keep it for personal use with a copy
 of the game you own; do not sell it or bundle it with a game image.
 
+## Save editor
+
+Optional, unofficial editor for the player's own `PLAYER.BIN`: BP, Bakugan stats,
+G-power, full Bakugan and card unlock, album progress and a byte diff between
+snapshots. It finds saves from both the direct GitHub install and the Recomp
+Store library (including a custom library path), shows the profile name inside
+each save, and lets you pick any other folder. No game code or game data is
+shipped.
+
+| | |
+|---|---|
+| Release | `save-editor-1.1` |
+| Asset | `bakugan-save-editor-1.1.zip` |
+| Contents | `BakuganSaveEditor.exe`, `README.md`, `LICENSE`, `NOTICE.md`, `source/`, `docs/` |
+| Port minimum | any version that writes `PLAYER.BIN` |
+
+Full unlock warns that some combinations can show as `COM_*_DUMMY` entries or not
+count in the album; a backup is always written first.
+
+Source code, save layout and build steps are in
+[`tools/save-editor`](tools/save-editor/README.md). The executable is unsigned,
+so Windows SmartScreen may ask for confirmation; the source is included in the
+zip if you prefer to run it with Python.
+
+![Save editor](tools/save-editor/docs/screenshot-bakugan.png)
+
 ## Generating the pack
 
 The zip is built by the port's tools from a local dump of the player's own copy:
