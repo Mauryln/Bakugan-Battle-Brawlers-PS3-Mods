@@ -42,10 +42,20 @@ shipped.
 Full unlock warns that some combinations can show as `COM_*_DUMMY` entries or not
 count in the album; a backup is always written first.
 
-Source code, save layout and build steps are in
-[`tools/save-editor`](tools/save-editor/README.md). The executable is unsigned,
-so Windows SmartScreen may ask for confirmation; the source is included in the
-zip if you prefer to run it with Python.
+### VirusTotal
+
+Both artifacts returned **0 detections** on VirusTotal.
+
+| File | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| `bakugan-save-editor-1.1.zip` | `2f9c502238beb999b5683a2db61b2409541690f94f06de48a6abc674dee50752` | [0/66](https://www.virustotal.com/gui/file/2f9c502238beb999b5683a2db61b2409541690f94f06de48a6abc674dee50752) |
+| `BakuganSaveEditor.exe` | `746152bbd32d3557e435cd80c73fab9d465c4364fdfa005499851c9bdd93d400` | [0/69](https://www.virustotal.com/gui/file/746152bbd32d3557e435cd80c73fab9d465c4364fdfa005499851c9bdd93d400) |
+
+The executable is not code-signed, so Windows SmartScreen can still ask for
+confirmation the first time.
+
+Source code, save layout, build steps and the hash table are in
+[`tools/save-editor`](tools/save-editor/README.md).
 
 ![Save editor](tools/save-editor/docs/screenshot-bakugan.png)
 

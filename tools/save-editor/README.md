@@ -9,11 +9,13 @@ and no disc image, and it is not part of the port's build.
 | --- | --- |
 | Release | `save-editor-1.1` |
 | Asset | `bakugan-save-editor-1.1.zip` |
-| Contents | `BakuganSaveEditor.exe`, `README.md`, `LICENSE`, `NOTICE.md`, `source/`, `docs/` |
+| Contents | `BakuganSaveEditor/BakuganSaveEditor.exe` + runtime, `README.md`, `LICENSE`, `NOTICE.md`, `source/`, `docs/` |
 | Port minimum | any version that writes `PLAYER.BIN` |
 
-The zip is self-contained. `source/` holds the same script plus `run.cmd` if you
-prefer to run it with Python instead of the executable.
+The zip is self-contained: extract it whole and run
+`BakuganSaveEditor\BakuganSaveEditor.exe` (it needs the DLLs and `tcl`/`tk`
+folders next to it). `source/` holds the same script plus `run.cmd` if you prefer
+to run it with Python instead.
 
 ![Overview](docs/screenshot-overview.png)
 
@@ -125,19 +127,31 @@ run.cmd
 
 ## Build the executable and the zip
 
-Python 3.12 is recommended; PyInstaller does not support every newer
-interpreter yet.
+The executable is built with Nuitka in standalone mode (it compiles the Python
+code with MSVC), which also keeps the antivirus heuristics quiet. Python 3.12,
+Nuitka and a Visual Studio C++ toolchain are required.
 
 ```powershell
-py -3.12 -m pip install --upgrade pyinstaller
-.\build_release.ps1 -Version 1.0
+py -3.12 -m pip install --upgrade nuitka ordered-set zstandard
+.\build_release.ps1 -Version 1.1
 ```
 
-The script regenerates `assets/icon.ico` if needed, builds
-`BakuganSaveEditor.exe` (`--onefile --windowed --noupx`, version resource and
-icon), stages the files and writes `dist\bakugan-save-editor-<version>.zip`,
-printing its SHA-256. UPX is deliberately not used: packed executables trigger
-antivirus heuristics.
+The script regenerates `assets/icon.ico` if needed, builds the standalone
+`BakuganSaveEditor` folder with link-time optimization and the version resource,
+runs `--selftest` on the result, stages `README.md`, `LICENSE`, `NOTICE.md`,
+`docs/` and `source/`, and writes `dist\bakugan-save-editor-<version>.zip`,
+printing its SHA-256. No UPX and no one-file packer: both trigger antivirus
+heuristics.
+
+## VirusTotal
+
+The release was checked with the VirusTotal API:
+
+| File | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| `BakuganSaveEditor.exe` | `746152bbd32d3557e435cd80c73fab9d465c4364fdfa005499851c9bdd93d400` | [0/69](https://www.virustotal.com/gui/file/746152bbd32d3557e435cd80c73fab9d465c4364fdfa005499851c9bdd93d400) |
+
+The zip is scanned per release; its SHA-256 and report are on the release page.
 
 ## Tests
 

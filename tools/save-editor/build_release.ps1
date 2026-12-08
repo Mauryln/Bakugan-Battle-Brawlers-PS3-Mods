@@ -15,16 +15,28 @@ if (-not (Test-Path "assets/icon.ico")) {
 
 $dist = Join-Path $root "dist"
 $stage = Join-Path $root "build/zip"
+$app = Join-Path $root "build/nuitka-lto/bakugan_save_editor.dist"
 Remove-Item $stage -Recurse -Force -ErrorAction SilentlyContinue
 New-Item -ItemType Directory -Force $dist, $stage | Out-Null
 
-& $Python @PythonArgs -m PyInstaller --noconfirm --clean --onefile --windowed --noupx `
-    --name BakuganSaveEditor --icon "$root\assets\icon.ico" --version-file "$root\version.txt" `
-    --add-data "$root\assets\icon.ico;assets" `
-    --distpath "build/app" --workpath "build/work" --specpath "build" "bakugan_save_editor.py"
-if ($LASTEXITCODE -ne 0) { throw "PyInstaller failed" }
+& $Python @PythonArgs -m nuitka --standalone --enable-plugin=tk-inter `
+    --windows-console-mode=disable `
+    --windows-icon-from-ico="assets/icon.ico" `
+    --include-data-files="assets/icon.ico=assets/icon.ico" `
+    --output-dir="build/nuitka-lto" --output-filename="BakuganSaveEditor.exe" `
+    --company-name="Mauryln" --product-name="Bakugan Save Editor" `
+    --file-version="$Version.0.0" --product-version="$Version.0.0" `
+    --lto=yes --python-flag=no_docstrings `
+    --assume-yes-for-downloads --remove-output "bakugan_save_editor.py"
+if ($LASTEXITCODE -ne 0) { throw "Nuitka failed" }
 
-Copy-Item "build/app/BakuganSaveEditor.exe" $stage
+$check = Start-Process -FilePath (Join-Path $app "BakuganSaveEditor.exe") `
+    -ArgumentList "--selftest" -PassThru -Wait
+if ($check.ExitCode -ne 0) { throw "self-test failed with exit code $($check.ExitCode)" }
+
+New-Item -ItemType Directory -Force (Join-Path $stage "BakuganSaveEditor") | Out-Null
+Copy-Item (Join-Path $app "*") (Join-Path $stage "BakuganSaveEditor") -Recurse
+
 $repo = Split-Path (Split-Path $root -Parent) -Parent
 Copy-Item "README.md" $stage
 Copy-Item (Join-Path $repo "LICENSE"), (Join-Path $repo "NOTICE.md") $stage

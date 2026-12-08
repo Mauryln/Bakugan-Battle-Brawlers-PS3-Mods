@@ -1037,8 +1037,8 @@ class EditorGUI:
                 "every change and the file is replaced atomically.",
                 "Close the game first: it rewrites its save on exit and would overwrite "
                 "the edit.",
-                "Mass unlock of Bakugan and cards stays disabled to avoid COM_*_DUMMY "
-                "entries. Use the modded shop for the rest.",
+                "Full unlock lives on the Unlock page: it warns about COM_*_DUMMY "
+                "entries and keeps a backup so you can restore the previous save.",
         ), start=1):
             ttk.Label(notes, text=f"•  {line}", style="SurfaceMuted.TLabel",
                       wraplength=self.px(820), justify="left").grid(
