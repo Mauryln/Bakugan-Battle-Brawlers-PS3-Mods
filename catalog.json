@@ -66,12 +66,12 @@
             "install_dir": "white_naga",
             "zip_prefix": "white_naga/",
             "size_mb": 2,
-            "pal_only": true,
+            "pal_only": false,
             "min_port_version": "1.5.3",
-            "name_es": "White Naga jugable (PAL)",
-            "name_en": "Playable White Naga (PAL)",
-            "desc_es": "Añade a White Naga (Darkus, especie 66, ranura 38 de la tienda, 500 BP, 470 G) con esfera, apertura y retrato propios. Solo edición PAL BLES00758.",
-            "desc_en": "Adds playable White Naga (Darkus, species 66, shop slot 38, 500 BP, 470 G) with custom sphere, opening and portrait. PAL BLES00758 only."
+            "name_es": "White Naga jugable",
+            "name_en": "Playable White Naga",
+            "desc_es": "Añade a White Naga (Darkus, especie 66, ranura 38 de la tienda, 500 BP, 470 G) con esfera, apertura y retrato propios (PAL BLES00758 y NTSC-U BLUS30356).",
+            "desc_en": "Adds playable White Naga (Darkus, species 66, shop slot 38, 500 BP, 470 G) with custom sphere, opening and portrait (PAL BLES00758 and NTSC-U BLUS30356)."
         },
         {
             "id": "alice_hal_g",
