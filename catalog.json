@@ -84,12 +84,12 @@
             "install_dir": "alice_hal_g",
             "zip_prefix": "alice_hal_g/",
             "size_mb": 14,
-            "pal_only": true,
+            "pal_only": false,
             "min_port_version": "1.5.3",
-            "name_es": "Alice y Hal-G jugables (PAL)",
-            "name_en": "Playable Alice & Hal-G (PAL)",
-            "desc_es": "Añade a Alice y Hal-G como personajes seleccionables en la Arena de batalla con voces en los 7 idiomas. Solo edición PAL BLES00758.",
-            "desc_en": "Adds Alice and Hal-G as selectable Battle Arena characters with voices in all 7 languages. PAL BLES00758 only."
+            "name_es": "Alice y Hal-G jugables",
+            "name_en": "Playable Alice & Hal-G",
+            "desc_es": "Añade a Alice y Hal-G como personajes seleccionables en la Arena de batalla con voces (PAL BLES00758 y NTSC-U BLUS30356).",
+            "desc_en": "Adds Alice and Hal-G as selectable Battle Arena characters with voices (PAL BLES00758 and NTSC-U BLUS30356)."
         },
         {
             "id": "online_multiplayer",
