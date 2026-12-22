@@ -135,6 +135,24 @@
       "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/challenge-mode-1.1",
       "sha256": "7373d7181f6de9e75953ab0014167031d36e441922c23f8875cc72b137977da2",
       "zip_prefix": "challenge_mode/"
+    },
+    {
+      "id": "fix_hd_anime_cards",
+      "kind": "custom_textures",
+      "version": "1.0",
+      "tag": "fix-hd-anime-cards-1.0",
+      "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/fix-hd-anime-cards-1.0/bakugan-fix-hd-anime-cards-1.0.zip",
+      "sha256": "b88cdf90b4fd57ccb11a5626d31a5f819fd1127558388d49ba335e0f76f7e97e",
+      "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/fix-hd-anime-cards-1.0",
+      "install_dir": "fix_hd_anime_cards",
+      "zip_prefix": "fix_hd_anime_cards/",
+      "size_mb": 9,
+      "pal_only": false,
+      "min_port_version": "1.5.3",
+      "name_es": "Frentes HD para Cartas del anime",
+      "name_en": "HD Anime Card Fronts Fix",
+      "desc_es": "Añade el frente de la carta Gate al estilo Anime HD. Selecciona «Anime HD» en Cartas del anime y pulsa Guardar o Jugar. Incluye ambos packs de cartas para futuras correcciones.",
+      "desc_en": "Adds the Gate Card front to the HD Anime style. Select \"HD Anime Back\" under Anime Cards and press Save or Play. Includes both card packs for future fixes."
     }
   ]
 }
