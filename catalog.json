@@ -64,11 +64,11 @@
         {
             "id": "white_naga",
             "kind": "white_naga",
-            "version": "1.0",
-            "tag": "white-naga-1.0",
-            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/white-naga-1.0/bakugan-white-naga-1.0.zip",
-            "sha256": "2d0ffc4810c9d0b3062592874bb407b0317e1786cf0679c28c25fd286cccc0f3",
-            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/white-naga-1.0",
+            "version": "1.2",
+            "tag": "white-naga-1.2",
+            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/white-naga-1.2/bakugan-white-naga-1.2.zip",
+            "sha256": "7f772309d46afd084e4b231798368a9d31457bd103a7f93fe04d3335c68ac212",
+            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/white-naga-1.2",
             "install_dir": "white_naga",
             "zip_prefix": "white_naga/",
             "size_mb": 2,
@@ -78,8 +78,7 @@
             "name_en": "Playable White Naga",
             "desc_es": "Añade a White Naga (Darkus, especie 66, ranura 38 de la tienda, 500 BP, 470 G) con esfera, apertura y retrato propios (PAL BLES00758 y NTSC-U BLUS30356).",
             "desc_en": "Adds playable White Naga (Darkus, species 66, shop slot 38, 500 BP, 470 G) with custom sphere, opening and portrait (PAL BLES00758 and NTSC-U BLUS30356).",
-            "filename": "bakugan-white-naga-1.0.zip",
-            "b2_url": "https://f005.backblazeb2.com/file/recomp-storage/mods/white_naga/1.0/bakugan-white-naga-1.0.zip"
+            "filename": "bakugan-white-naga-1.2.zip"
         },
         {
             "id": "alice_hal_g",
