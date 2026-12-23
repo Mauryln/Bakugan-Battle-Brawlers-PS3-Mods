@@ -218,6 +218,23 @@
             "desc_es": "Traducción al portugués de Brasil por placionda (https://www.youtube.com/@placionda): textos, 19 bancos de UI, 191 cartas y subtítulos de 26 escenas con 355 cues. Incluye el pack completo del mod; requiere tu propio dump PAL BLES00758.",
             "desc_en": "Brazilian Portuguese translation by placionda (https://www.youtube.com/@placionda): text, 19 UI banks, 191 cards and subtitles for 26 scenes / 355 cues. Includes the complete mod pack; requires your own PAL BLES00758 dump.",
             "b2_url": "https://f005.backblazeb2.com/file/recomp-storage/mods/pt_br/1.1/bakugan-ptbr-1.1.zip"
+        },
+        {
+            "id": "arena_continua",
+            "kind": "plugin",
+            "version": "1.1",
+            "b2_url": "https://f005.backblazeb2.com/file/recomp-storage/mods/arena_continua/1.1/bakugan-arena-continua-1.1.zip",
+            "sha256": "5ef434a4cf2ce3e6924492d12892a5f1639efa28070160540a86b2435e256062",
+            "install_dir": "arena_continua",
+            "zip_prefix": "arena_continua/",
+            "size_mb": 1,
+            "pal_only": false,
+            "min_port_version": "1.5.3.2",
+            "filename": "bakugan-arena-continua-1.1.zip",
+            "name_es": "Arena Continua",
+            "name_en": "Arena Continua",
+            "desc_es": "Mantiene visibles a los combatientes y quita el desenfoque de la arena; anima los lanzamientos con bancos privados generados desde tu propio D00. Activalo desde Mods y reinicia el launcher.",
+            "desc_en": "Keeps combatants visible and removes arena depth of field; animates throws with private banks generated from your own D00. Enable it from Mods and restart the launcher."
         }
     ]
 }
