@@ -103,6 +103,7 @@
         {
             "id": "female_mc",
             "kind": "female_mc",
+            "enabled": false,
             "version": "1.0",
             "tag": "female-mc-1.0",
             "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/female-mc-1.0/bakugan-female-mc-1.0.zip",
