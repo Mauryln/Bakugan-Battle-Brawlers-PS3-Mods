@@ -153,6 +153,26 @@
       "name_en": "HD Anime Card Fronts Fix",
       "desc_es": "Añade el frente de la carta Gate al estilo Anime HD. Selecciona «Anime HD» en Cartas del anime y pulsa Guardar o Jugar. Incluye ambos packs de cartas para futuras correcciones.",
       "desc_en": "Adds the Gate Card front to the HD Anime style. Select \"HD Anime Back\" under Anime Cards and press Save or Play. Includes both card packs for future fixes."
+    },
+    {
+      "id": "pt_br",
+      "kind": "pt_br",
+      "version": "1.0",
+      "tag": "ptbr-1.0",
+      "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/ptbr-1.0/bakugan-ptbr-1.0.zip",
+      "sha256": "f777759f2c8f0804fb5a447dcfab1baf6e493f81537c8a1060740ab31a68a08b",
+      "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/ptbr-1.0",
+      "install_dir": "pt_br",
+      "zip_prefix": "pt_br/",
+      "size_mb": 4,
+      "size_bytes": 3911421,
+      "filename": "bakugan-ptbr-1.0.zip",
+      "pal_only": true,
+      "min_port_version": "1.5.3.1",
+      "name_es": "Português (BR) — Traducción",
+      "name_en": "Brazilian Portuguese Translation",
+      "desc_es": "Traducción al portugués de Brasil por placionda (https://www.youtube.com/@placionda): textos, 19 bancos de UI, 191 cartas y subtítulos de 26 escenas con 355 cues. No incluye archivos del juego; requiere tu propio dump PAL BLES00758.",
+      "desc_en": "Brazilian Portuguese translation by placionda (https://www.youtube.com/@placionda): text, 19 UI banks, 191 cards and subtitles for 26 scenes / 355 cues. Does not include game files; requires your own PAL BLES00758 dump."
     }
   ]
 }
