@@ -73,3 +73,20 @@ python tools\hd_pack_release.py --version 1.0
 `hd_pack_release.py` prints the `prepare.options` fragment (URL + SHA-256) used by
 `recomplauncher.json` in the port. Upload the generated zip to a release in this
 repository; nothing else is needed.
+
+## Arena Enhancement
+
+Optional launcher plugin for **Arena Enhancement** (`arena_continua`), created by
+**Placionda** (<https://www.youtube.com/@placionda>), author of the PT-BR
+translation mod. It keeps players visible during arena presentations, removes
+arena depth of field and animates throws with private banks generated from the
+player's own D00 dump. Install and enable it from the launcher's Mods tab, then
+restart the launcher. Works on Recomp 1.5.3.2 for PAL BLES00758 and NTSC-U
+BLUS30356.
+
+| | |
+|---|---|
+| Release | `arena-enhancement-1.1` |
+| Asset | `bakugan-arena-continua-1.1.zip` |
+| Contents | `arena_continua/mod.json`, `arena_continua/BakuganArena.dll` |
+| Port minimum | 1.5.3.2 |
