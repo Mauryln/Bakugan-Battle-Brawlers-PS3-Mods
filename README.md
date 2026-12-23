@@ -86,7 +86,7 @@ BLUS30356.
 
 | | |
 |---|---|
-| Release | `arena-enhancement-1.1` |
-| Asset | `bakugan-arena-continua-1.1.zip` |
+| Release | `arena-enhancement-1.2` |
+| Asset | `bakugan-arena-continua-1.2.zip` |
 | Contents | `arena_continua/mod.json`, `arena_continua/BakuganArena.dll` |
 | Port minimum | 1.5.3.2 |
