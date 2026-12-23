@@ -223,7 +223,6 @@
             "id": "arena_continua",
             "kind": "plugin",
             "version": "1.1",
-            "b2_url": "https://f005.backblazeb2.com/file/recomp-storage/mods/arena_continua/1.1/bakugan-arena-continua-1.1.zip",
             "sha256": "534e3c0b30d837bd07c9e5c56c5b19eeddc811446069edc3f0b11baba228ab7c",
             "install_dir": "arena_continua",
             "zip_prefix": "arena_continua/",
@@ -234,7 +233,10 @@
             "name_es": "Arena Enhancement",
             "name_en": "Arena Enhancement",
             "desc_es": "Mantiene visibles a los combatientes y quita el desenfoque de la arena; anima los lanzamientos con bancos privados generados desde tu propio D00. Activalo desde Mods y reinicia el launcher.",
-            "desc_en": "Keeps combatants visible and removes arena depth of field; animates throws with private banks generated from your own D00. Enable it from Mods and restart the launcher."
+            "desc_en": "Keeps combatants visible and removes arena depth of field; animates throws with private banks generated from your own D00. Enable it from Mods and restart the launcher.",
+            "tag": "arena-enhancement-1.1",
+            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/arena-enhancement-1.1/bakugan-arena-continua-1.1.zip",
+            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/arena-enhancement-1.1"
         }
     ]
 }
