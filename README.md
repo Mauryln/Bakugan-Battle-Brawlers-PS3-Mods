@@ -90,3 +90,36 @@ BLUS30356.
 | Asset | `bakugan-arena-continua-1.3.zip` |
 | Contents | `arena_continua/mod.json`, `arena_continua/BakuganArena.dll` |
 | Port minimum | 1.5.3.2 |
+
+## Playable White Naga
+
+Playable White Naga (`white_naga`, v1.3) with upgraded articulated model, Phase 2
+Void Core + spiraling beam attack VFX and custom SFX banks (`5491.bin` / `5537.bin`).
+Compatible with PAL `BLES00758` and NTSC-U `BLUS30356`.
+
+Special thanks and full credit to **`@nsyds0096`** (Discord) for providing the
+White Naga model — without her, this mod would not have been possible.
+
+| | |
+|---|---|
+| Release | `white-naga-1.3` |
+| Asset | `bakugan-white-naga-1.3.zip` |
+| Credits | `@nsyds0096` (Discord) — White Naga model |
+| Port minimum | 1.5.3 |
+
+## Female Protagonist (`female_mc`)
+
+Standalone native GLB modular protagonist mod (`female_mc`, v1.1) with 24 wardrobe
+selectors, attribute colors, adapted animations, UI icons and all 137 voices across
+7 languages. Requires PAL `BLES00758` and Recomp `1.5.3.3+`.
+
+Special thanks and full credit to **`@nsyds0096`** (Discord) for providing the
+outfit designs for the Female MC mod — without her, this mod would not have been
+possible.
+
+| | |
+|---|---|
+| Release | `female-mc-1.1` |
+| Asset | `bakugan-female-mc-1.1.zip` |
+| Credits | `@nsyds0096` (Discord) — Female MC outfit designs |
+| Port minimum | 1.5.3.3 |
