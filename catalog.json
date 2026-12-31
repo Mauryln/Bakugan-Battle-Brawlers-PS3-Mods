@@ -44,12 +44,12 @@
         {
             "id": "save_editor",
             "kind": "save_editor",
-            "version": "1.2",
-            "tag": "save-editor-1.2",
-            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/save-editor-1.2/bakugan-save-editor-1.2.zip",
+            "version": "1.2.1",
+            "tag": "save-editor-1.2.1",
+            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/save-editor-1.2.1/bakugan-save-editor-1.2.1.zip",
             "gamebanana_url": "",
-            "sha256": "6fc1bbc892cef293e5e40cfc68f8320e381751b368d83d72a9de3338ed335ad9",
-            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/save-editor-1.2",
+            "sha256": "213f99c92695a24a4195045ffdf7454fcaf80a83cc72d454dde059b8b5048f2e",
+            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/save-editor-1.2.1",
             "install_dir": "save_editor",
             "zip_prefix": "",
             "size_mb": 17,
@@ -59,7 +59,7 @@
             "name_en": "Save Editor",
             "desc_es": "Edita perfil, atributo, BP, Bakugan, estadísticas, cartas, mazos de Arena y desbloqueos con buscador y copia de seguridad automática. Cierra el juego antes de guardar.",
             "desc_en": "Edit profile, attribute, BP, Bakugan, stats, cards, Arena decks and unlocks with search and automatic backup. Close the game before saving.",
-            "filename": "bakugan-save-editor-1.2.zip"
+            "filename": "bakugan-save-editor-1.2.1.zip"
         },
         {
             "id": "white_naga",
