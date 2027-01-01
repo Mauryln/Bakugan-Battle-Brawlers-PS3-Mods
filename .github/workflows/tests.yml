@@ -16,16 +16,3 @@ jobs:
         run: python -m compileall -q tools/save-editor
       - name: Run the save format tests
         run: python -m unittest discover -s tools/save-editor/tests -v
-  texture-extractor:
-    runs-on: windows-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - name: Install Pillow
-        run: python -m pip install "pillow>=10"
-      - name: Compile the tool
-        run: python -m compileall -q tools/texture-extractor
-      - name: Run the extractor tests
-        run: python -m unittest discover -s tools/texture-extractor/tests -v

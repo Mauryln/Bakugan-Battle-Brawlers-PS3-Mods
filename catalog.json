@@ -62,26 +62,6 @@
             "filename": "bakugan-save-editor-1.2.2.zip"
         },
         {
-            "id": "texture_extractor",
-            "kind": "texture_extractor",
-            "version": "1.0.0",
-            "tag": "texture-extractor-1.0.0",
-            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/texture-extractor-1.0.0/bakugan-texture-extractor-1.0.0.zip",
-            "gamebanana_url": "",
-            "sha256": "2641e9128e9b914da884a5b84481dd05a07b4161e436878e1eac4022c0c2e82a",
-            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/texture-extractor-1.0.0",
-            "install_dir": "texture_extractor",
-            "zip_prefix": "",
-            "size_mb": 17,
-            "pal_only": false,
-            "min_port_version": "1.5.3",
-            "name_es": "Extractor de texturas",
-            "name_en": "Texture Extractor",
-            "desc_es": "Extrae las texturas del juego a PNG con su hash RSX y las instala en custom_textures. Compatible con PAL BLES00758 y NTSC-U BLUS30356. No modifica D00.BIN, D00.ARC ni la partida.",
-            "desc_en": "Extracts the game textures to PNG with their RSX hash and installs them into custom_textures. Works with PAL BLES00758 and NTSC-U BLUS30356. Does not modify D00.BIN, D00.ARC or saves.",
-            "filename": "bakugan-texture-extractor-1.0.0.zip"
-        },
-        {
             "id": "white_naga",
             "kind": "white_naga",
             "version": "1.4",
