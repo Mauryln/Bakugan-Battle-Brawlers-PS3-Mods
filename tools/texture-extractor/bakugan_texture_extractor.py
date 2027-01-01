@@ -1051,7 +1051,7 @@ def run_gui(initial_game=None, initial_out=None) -> int:
     cat_frame = ttk.LabelFrame(root, text="Categories", padding=8)
     cat_frame.pack(fill="x", padx=10, pady=(4, 6))
     ttk.Checkbutton(cat_frame, text="All categories (extract everything)", variable=all_var,
-                    command=lambda: toggle_all()).grid(row=0, column=0, columnspan=2, sticky="w")
+                    command=toggle_all).grid(row=0, column=0, columnspan=2, sticky="w")
     row = 1
     for key, (label, _matcher) in list(CATEGORIES.items()) + [("other", ("Other", None))]:
         var = tk.BooleanVar(value=False)
@@ -1074,13 +1074,13 @@ def run_gui(initial_game=None, initial_out=None) -> int:
 
     actions = ttk.Frame(root, padding=10)
     actions.pack(fill="x")
-    extract_btn = ttk.Button(actions, text="Extract textures", command=lambda: start_extract())
+    extract_btn = ttk.Button(actions, text="Extract textures", command=start_extract)
     extract_btn.pack(side="left")
-    stop_btn = ttk.Button(actions, text="Stop", command=lambda: stop_extract(), state="disabled")
+    stop_btn = ttk.Button(actions, text="Stop", command=stop_extract, state="disabled")
     stop_btn.pack(side="left", padx=6)
-    ttk.Button(actions, text="Open output folder", command=lambda: open_output()).pack(side="left", padx=(18, 6))
-    ttk.Button(actions, text="Install PNG(s) to custom_textures...", command=lambda: install_pngs()).pack(side="left", padx=6)
-    ttk.Button(actions, text="Open custom_textures", command=lambda: open_custom()).pack(side="left", padx=6)
+    ttk.Button(actions, text="Open output folder", command=open_output).pack(side="left", padx=(18, 6))
+    ttk.Button(actions, text="Install PNG(s) to custom_textures...", command=install_pngs).pack(side="left", padx=6)
+    ttk.Button(actions, text="Open custom_textures", command=open_custom).pack(side="left", padx=6)
 
     progress = ttk.Progressbar(root, mode="determinate", maximum=100)
     progress.pack(fill="x", padx=10, pady=(0, 4))
