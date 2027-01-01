@@ -59,6 +59,50 @@ Source code, save layout, build steps and the hash table are in
 
 ![Save editor](tools/save-editor/docs/screenshot-bakugan.png)
 
+## Texture extractor
+
+Optional extractor for the player's own `D00.BIN` / `D00.ARC` (and `EBOOT.elf`
+for the attribute table). It exports decodable RSX/GTF textures as PNG named
+with their exact 16-character RSX content hash, organized into friendly folders
+(`2D/UI`, `2D/Cards`, `2D/Bakugan`, `2D/Portraits`, `3D/Bakugan`,
+`3D/Playable_Characters`, `3D/Battlefields`, ...). It also reproduces the
+port's runtime extra attribute variants bit-for-bit (via a small
+`portrait_patch_bridge.dll` built from `portrait_patch.h`), e.g. **Aquos
+Dragonoid** portraits and 3D model textures, under `2D/Portraits_Recolored` and
+`3D/Bakugan_Recolored`. Works with PAL `BLES00758` and NTSC-U `BLUS30356`; it
+never modifies the dump.
+
+The GUI is in English with three sections: **Extract Everything**, **Extract 2D
+Elements** and **Extract 3D Elements** (selectable groups including Bakugan,
+Playable Characters, Battlefields, extra attribute variants, etc.). Edit an
+extracted PNG (same size) and press **Install PNG(s) to custom_textures...**, or
+copy it flat as `<hash>.png` into `mods\custom_textures` and restart the game.
+No game code or game data is shipped. Installed mod overlays such as White Naga
+or Alpha Hydranoid are not part of this D00 extraction.
+
+| | |
+|---|---|
+| Release | `texture-extractor-2.1.0` |
+| Asset | `bakugan-texture-extractor-2.1.0.zip` (~18 MB) |
+| Contents | `BakuganTextureExtractor/BakuganTextureExtractor.exe` + runtime + DLLs, `README.md`, `LICENSE`, `NOTICE.md`, `source/` |
+| Port minimum | 1.5.3 (adds `custom_textures` overrides) |
+
+Verified on PAL BLES00758: 4492 files including 3435 native GTF textures, 333
+extra attribute portraits, 710 extra attribute 3D textures (112 species/attr
+folders) and 3 system PNGs; all 76 known HD pack hashes included; Aquos
+Dragonoid hashes match the runtime `portrait_patch.h` output bit-for-bit. Full
+instructions in Spanish and English are in
+[`tools/texture-extractor/README.md`](tools/texture-extractor/README.md).
+
+### VirusTotal
+
+Both artifacts returned **0 detections** on VirusTotal.
+
+| File | SHA-256 | VirusTotal |
+| --- | --- | --- |
+| `bakugan-texture-extractor-2.1.0.zip` | `091c06480718adfd27442a96b373abccd983f9eb2fd6b50f802fd78498621f21` | [0/74](https://www.virustotal.com/gui/file/091c06480718adfd27442a96b373abccd983f9eb2fd6b50f802fd78498621f21) |
+| `BakuganTextureExtractor.exe` | `11d7646a94a22f702312c11159eddefbd1f32a24f65c9db8ee8a79e16216288a` | [0/74](https://www.virustotal.com/gui/file/11d7646a94a22f702312c11159eddefbd1f32a24f65c9db8ee8a79e16216288a) |
+
 ## Generating the pack
 
 The zip is built by the port's tools from a local dump of the player's own copy:

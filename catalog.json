@@ -62,6 +62,26 @@
             "filename": "bakugan-save-editor-1.2.2.zip"
         },
         {
+            "id": "texture_extractor",
+            "kind": "texture_extractor",
+            "version": "2.1.0",
+            "tag": "texture-extractor-2.1.0",
+            "url": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/download/texture-extractor-2.1.0/bakugan-texture-extractor-2.1.0.zip",
+            "gamebanana_url": "",
+            "sha256": "091c06480718adfd27442a96b373abccd983f9eb2fd6b50f802fd78498621f21",
+            "page": "https://github.com/Mauryln/Bakugan-Battle-Brawlers-PS3-Mods/releases/tag/texture-extractor-2.1.0",
+            "install_dir": "texture_extractor",
+            "zip_prefix": "",
+            "size_mb": 18,
+            "pal_only": false,
+            "min_port_version": "1.5.3",
+            "name_es": "Extractor de texturas",
+            "name_en": "Texture Extractor",
+            "desc_es": "Extrae las texturas del juego a PNG con su hash RSX exacto, incluidas las variantes extra de atributos que genera el port (ej. Aquos Dragonoid), organizadas por categorías y con instalación en custom_textures. Compatible con PAL BLES00758 y NTSC-U BLUS30356. No modifica D00.BIN, D00.ARC ni la partida.",
+            "desc_en": "Extracts the game textures to PNG with their exact RSX hash, including the port's runtime extra attribute variants (e.g. Aquos Dragonoid), organized into folders and installable into custom_textures. Works with PAL BLES00758 and NTSC-U BLUS30356. Does not modify D00.BIN, D00.ARC or saves.",
+            "filename": "bakugan-texture-extractor-2.1.0.zip"
+        },
+        {
             "id": "white_naga",
             "kind": "white_naga",
             "version": "1.4",

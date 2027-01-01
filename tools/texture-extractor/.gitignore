@@ -1,0 +1,10 @@
+build/
+dist/
+__pycache__/
+*.pyc
+fast_fnv.dll
+fast_fnv.lib
+fast_fnv.exp
+portrait_patch_bridge.dll
+portrait_patch_bridge.lib
+portrait_patch_bridge.exp
