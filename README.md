@@ -87,9 +87,9 @@ or Alpha Hydranoid are not part of this D00 extraction.
 | Contents | `BakuganTextureExtractor/BakuganTextureExtractor.exe` + runtime + DLLs, `README.md`, `LICENSE`, `NOTICE.md`, `source/` |
 | Port minimum | 1.5.3 (adds `custom_textures` overrides) |
 
-Verified on PAL BLES00758: 4492 files including 3435 native GTF textures, 333
-extra attribute portraits, 710 extra attribute 3D textures (112 species/attr
-folders) and 3 system PNGs; all 76 known HD pack hashes included; Aquos
+Verified on PAL BLES00758: 4492 files including 333 extra attribute portraits,
+710 extra attribute 3D textures (112 species/attr folders), 3 system PNGs and
+native textures; all 76 known HD pack hashes included; Aquos
 Dragonoid hashes match the runtime `portrait_patch.h` output bit-for-bit. Full
 instructions in Spanish and English are in
 [`tools/texture-extractor/README.md`](tools/texture-extractor/README.md).
