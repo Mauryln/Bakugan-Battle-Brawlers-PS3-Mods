@@ -1,0 +1,7 @@
+build/
+dist/
+__pycache__/
+*.pyc
+fast_fnv.dll
+fast_fnv.lib
+fast_fnv.exp

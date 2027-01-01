@@ -59,6 +59,29 @@ Source code, save layout, build steps and the hash table are in
 
 ![Save editor](tools/save-editor/docs/screenshot-bakugan.png)
 
+## Texture extractor
+
+Optional extractor for the player's own `D00.BIN` / `D00.ARC`. It exports
+decodable RSX/GTF textures as PNG named with their exact 16-character RSX
+content hash, ready for `%LOCALAPPDATA%\BakuganRecomp\mods\custom_textures\`.
+Works with PAL `BLES00758` and NTSC-U `BLUS30356`; it never modifies the dump.
+Extract all categories (`spani`, `bakugan`, `card`, `battlefield`, `player`,
+`story`, `font`, `effect`, `other`) or pick one, edit a PNG keeping its name
+hash prefix, and press **Install PNG(s) to custom_textures...** (or copy it
+flat as `<hash>.png` to `mods\custom_textures`). Restart the game to apply.
+No game code or game data is shipped.
+
+| | |
+|---|---|
+| Release | `texture-extractor-1.0.0` |
+| Asset | `bakugan-texture-extractor-1.0.0.zip` (~17 MB) |
+| Contents | `BakuganTextureExtractor/BakuganTextureExtractor.exe` + runtime, `README.md`, `LICENSE`, `NOTICE.md`, `source/` |
+| Port minimum | 1.5.3 (adds `custom_textures` overrides) |
+
+Verified on PAL BLES00758: 3435 unique PNGs, including all 76 known HD pack
+hashes. Full instructions in Spanish and English are in
+[`tools/texture-extractor/README.md`](tools/texture-extractor/README.md).
+
 ## Generating the pack
 
 The zip is built by the port's tools from a local dump of the player's own copy:
